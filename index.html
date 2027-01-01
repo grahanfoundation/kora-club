@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kora Club | Boutique stays, small getaways and bespoke trips</title>
+<meta name="description" content="Kora Club plans soulful getaways to offbeat, lesser-known places, curated around the people going. Boutique stays, small getaways and bespoke trips in India and abroad.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b5532e">
+<meta property="og:title" content="Kora Club | Escape the ordinary">
+<meta property="og:description" content="Kora means a blank page. Let's fill it with offbeat, lesser-known places.">
+<meta property="og:image" content="https://grahanfoundation.org/kora-club/images/getaways.webp">
+<link rel="icon" href="images/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--clay:#b5532e;--clay-deep:#8f3d20;--page:#fcf5ea;--sand:#f1e5d3;--sun:#f2c17a;--ink:#2c211b;--soft:#6b574a;
+--serif:"Cormorant Garamond","Tiro Devanagari Hindi",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:var(--clay);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;text-wrap:balance}
+em{font-style:italic;color:var(--clay)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px;color:var(--page)}
+.bar>a{display:block;width:112px;height:88px;overflow:hidden}
+.bar img{width:150px;max-width:none;height:150px;margin:-31px 0 0 -19px}
+.bar nav{display:flex;gap:22px;font-size:15px;font-weight:500}
+.bar nav a{text-decoration:none;padding:10px 0}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:5px}
+/* the blank page */
+.sheet{position:relative;background:var(--page);border-radius:14px;padding:clamp(34px,6vw,76px) clamp(24px,5vw,68px) clamp(34px,5vw,64px) clamp(46px,8vw,104px);box-shadow:0 18px 40px #5a220b55}
+.sheet::before{content:"";position:absolute;left:clamp(16px,2.6vw,32px);top:28px;bottom:28px;width:9px;background:radial-gradient(circle at 50% 50%,var(--clay) 4px,transparent 4.6px) 0 0/9px 46px}
+.hero{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(46px,7vw,88px);letter-spacing:-.015em}
+.hero h1 span{color:var(--clay);font-family:"Tiro Devanagari Hindi",var(--serif);font-weight:400}
+.fill{font:500 clamp(25px,3vw,34px)/1.7 var(--serif);margin:26px 0 28px}
+.fill select{appearance:none;font:italic 600 1em/1.2 var(--serif);color:var(--clay);background:none;border:0;border-bottom:2px solid var(--sun);border-radius:0;padding:2px 24px 2px 2px;max-width:100%;cursor:pointer;background:linear-gradient(45deg,transparent 50%,var(--clay) 50%) right 9px top 58%/7px 7px no-repeat,linear-gradient(-45deg,transparent 50%,var(--clay) 50%) right 3px top 58%/7px 7px no-repeat}
+.fill select option{font:400 16px var(--sans);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:99px;border:0;background:var(--clay);color:var(--page);font:600 16px/1.2 var(--sans);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--clay-deep)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.note{margin-top:14px;font-size:15px;color:var(--soft);min-height:1.6em}
+.photo{background:#fff;padding:10px;box-shadow:0 8px 22px #5a3a2440;rotate:2.5deg;position:relative}
+.photo::before{content:"";position:absolute;top:-13px;left:50%;width:104px;height:28px;translate:-50%;rotate:-3deg;background:#e7b27ab3}
+.photo img{aspect-ratio:1/1.02;object-fit:cover;object-position:50% 0}
+section{padding:clamp(60px,9vw,112px) 0}
+.cream{background:var(--page)}
+h2{font-size:clamp(38px,5.2vw,64px);letter-spacing:-.01em}
+/* services */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,64px);align-items:center;margin-top:clamp(36px,5vw,60px)}
+.svc:nth-of-type(even) figure{order:2}
+.svc img{aspect-ratio:1440/900;object-fit:cover;object-position:50% 0;border-radius:10px}
+.svc h3{font-size:clamp(30px,3.6vw,44px);margin-bottom:12px}
+.svc p{max-width:44ch;color:var(--soft)}
+/* her weekend */
+.hw{color:var(--page);display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,6vw,80px);align-items:center}
+.hw figure{border-radius:999px 999px 10px 10px;overflow:hidden;border:2px solid var(--sun);padding:9px}
+.hw img{border-radius:999px 999px 4px 4px;aspect-ratio:1/1.0;object-fit:cover;object-position:50% 55%;transform:scale(1.28)}
+.hw figure>div{border-radius:999px 999px 4px 4px;overflow:hidden}
+.hw em{color:var(--sun)}
+.date{font:600 clamp(24px,2.7vw,31px)/1.25 var(--serif);margin:16px 0 20px}
+.hw ul{list-style:none;padding:0;margin:0 0 30px;border-top:1px solid #fcf5ea55}
+.hw li{padding:14px 0;border-bottom:1px solid #fcf5ea55}
+.hw li b{display:block;font:600 24px/1.2 var(--serif)}
+.hw .btn:not(.line){background:var(--page);color:var(--clay-deep)}
+.hw .btn:not(.line):hover{background:var(--sun)}
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,4vw,48px) clamp(18px,3vw,36px);list-style:none;padding:0;margin-top:clamp(36px,5vw,60px)}
+.rules img{aspect-ratio:1;object-fit:cover;object-position:50% 0}
+.rules .photo{rotate:-1.2deg;padding:8px}
+.rules li:nth-child(even) .photo{rotate:1.4deg}
+.rules p{font:italic 600 clamp(23px,2.3vw,28px)/1.2 var(--serif);margin-top:18px;text-wrap:balance}
+/* hosts */
+.end{color:var(--page);text-align:center}
+.end h2{max-width:19ch;margin:0 auto 18px}
+.end p{max-width:50ch;margin:0 auto 30px}
+.end .acts{justify-content:center}
+.end .btn:not(.line){background:var(--page);color:var(--clay-deep)}
+.end .btn:not(.line):hover{background:var(--sun)}
+.sun{width:min(520px,80%);height:54px;margin:0 auto 40px;border-bottom:2px solid var(--page);background:radial-gradient(circle at 50% 100%,var(--sun) 45px,transparent 46px)}
+footer{border-top:1px solid #fcf5ea40;color:var(--page);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-block:24px}
+footer a,footer span{display:inline-block;padding:6px 0}
+@media(max-width:780px){
+.bar nav a:first-child{display:none}
+.hero,.svc,.hw{grid-template-columns:1fr}
+.svc:nth-of-type(even) figure{order:0}
+.hero .photo{width:min(78%,320px);margin:6px auto 0}
+.hero .photo img{aspect-ratio:1}
+.rules{grid-template-columns:1fr 1fr}
+.rules .photo::before{width:64px;height:20px;top:-9px}
+.wrap{padding:0 16px}
+}
+@media(max-width:400px){.rules p{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap bar">
+  <a href="#top" aria-label="Kora Club, home"><img src="images/logo.webp" alt="Kora Club" width="1080" height="1080"></a>
+  <nav><a href="#rules">How we travel</a><a href="#weekend">Her Weekend</a><a href="#plan">Plan a trip</a></nav>
+</header>
+
+<main id="top">
+<div class="wrap" style="padding-bottom:clamp(44px,7vw,84px)">
+  <div class="sheet hero">
+    <div>
+      <h1><span lang="hi">कोरा</span> means a blank page.</h1>
+      <form id="plan">
+        <p class="fill">I want to wake up in
+          <select id="a" aria-label="Where"><option>a hill town</option><option>a beach shack</option><option>a farmstay</option><option>somewhere new</option></select>
+          with
+          <select id="b" aria-label="With whom"><option>my girls</option><option>just myself</option><option>my family</option><option>my whole group</option></select>
+          for
+          <select id="c" aria-label="How long"><option>a weekend</option><option>a few days</option><option>a whole week</option></select>.</p>
+        <div class="acts"><button class="btn">Send this to Kora</button></div>
+        <p class="note" id="note" role="status">Fill in the blanks. It opens an Instagram chat with us.</p>
+      </form>
+    </div>
+    <figure class="photo"><img src="images/golden.webp" alt="Sun low over a lake with hills behind it" width="1400" height="1866"></figure>
+  </div>
+</div>
+
+<section class="cream"><div class="wrap">
+  <h2>We fill it with offbeat, <em>lesser-known places.</em></h2>
+  <article class="svc"><figure><img src="images/stays.webp" alt="Six women lined up with their suitcases outside a stay" width="1400" height="1752" loading="lazy"></figure>
+    <div><h3>Curated boutique stays</h3><p>Handpicked stays we have visited and loved. Tell us what you are looking for, and we will recommend the right one and book it for you.</p></div></article>
+  <article class="svc"><figure><img src="images/getaways.webp" alt="Five women standing arm in arm in the sea" width="1400" height="1752" loading="lazy"></figure>
+    <div><h3>Small getaways</h3><p>Soulful trips planned end to end: the stay, food, experiences and travel. Small groups, open to all. You just show up.</p></div></article>
+  <article class="svc"><figure><img src="images/bespoke.webp" alt="Four women looking up at a waterfall" width="1400" height="1752" loading="lazy"></figure>
+    <div><h3>Bespoke trip planning</h3><p>Travelling as a group? Tell us what you love, and we will design the whole trip around you, in India or abroad.</p></div></article>
+</div></section>
+
+<section id="weekend"><div class="wrap hw">
+  <figure><div><img src="images/cottage.webp" alt="Wooden-roofed cottage in a garden at dusk" width="640" height="1136" loading="lazy"></div></figure>
+  <div>
+    <h2>Her <em>Weekend</em></h2>
+    <p class="date" id="date">9 and 10 January 2027, near Dahanu</p>
+    <ul>
+      <li><b>Women only</b>A small, warm circle. Come with your bestie, or come solo.</li>
+      <li><b>Yoga by the beach</b>Roll out your mat and slow everything down.</li>
+      <li><b>Farm to table</b>Fresh, seasonal food, picked from the farm.</li>
+    </ul>
+    <div class="acts"><a class="btn" id="ask" href="https://forms.gle/sjmWwnWgE9oPLDw46">Enquire about Her Weekend</a><a class="btn line" href="tel:+918850132357">Call Poonam</a></div>
+  </div>
+</div></section>
+
+<section class="cream" id="rules"><div class="wrap">
+  <h2>Little rules <em>we travel by</em></h2>
+  <ul class="rules">
+    <li><div class="photo"><img src="images/chai.webp" alt="A kulhad of chai held up to the hills" width="1400" height="1866" loading="lazy"></div><p>Start slow. One chai, one view, no rush.</p></li>
+    <li><div class="photo"><img src="images/lake.webp" alt="Woman looking out over a green lake" width="1400" height="1866" loading="lazy"></div><p>It’s okay to fall behind. The view will wait.</p></li>
+    <li><div class="photo"><img src="images/temple.webp" alt="Woman looking up at a carved temple tower" width="1400" height="1866" loading="lazy"></div><p>Look up.</p></li>
+    <li><div class="photo"><img src="images/clogs.webp" alt="Two friends posing in giant yellow clogs" width="1400" height="1866" loading="lazy"></div><p>Be silly. Take the photo.</p></li>
+    <li><div class="photo"><img src="images/golden.webp" alt="Golden light on the water at sunset" width="1400" height="1866" loading="lazy"></div><p>Always stay for the golden hour.</p></li>
+    <li><div class="photo"><img src="images/laugh.webp" alt="Four friends laughing on a train platform" width="1400" height="1866" loading="lazy"></div><p>Laugh louder than you planned to.</p></li>
+  </ul>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <div class="sun" aria-hidden="true"></div>
+  <h2>You pack the bag. Leave the rest to us.</h2>
+  <p>Your hosts are <a href="https://www.instagram.com/sharda.poonam30/">Poonam</a> and <a href="https://www.instagram.com/_simranagrawal_/">Simran</a>. Send us “KORA” on Instagram and we will start planning.</p>
+  <div class="acts"><a class="btn" href="https://ig.me/m/koraclub.official">Message us on Instagram</a><a class="btn line" href="tel:+918850132357">Call Poonam</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a href="https://www.instagram.com/koraclub.official/">@koraclub.official</a><span>Mumbai</span><a href="https://www.instagram.com/projecthirkani/">Website by Project Hirkani</a></div></footer>
+
+<script>
+const $=i=>document.getElementById(i);
+$('plan').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const m=`KORA! I want to wake up in ${$('a').value} with ${$('b').value} for ${$('c').value}.`;
+  try{await navigator.clipboard.writeText(m);$('note').textContent='Your message is copied. Paste it in the chat and send.'}
+  catch(_){$('note').textContent='Send us this message: '+m}
+  const u='https://ig.me/m/koraclub.official';
+  if(!window.open(u,'_blank'))location.href=u;
+});
+// After the retreat, stop advertising the old date
+if(Date.now()>Date.parse('2027-01-11T00:00:00+05:30')){
+  $('date').textContent='Next dates coming soon';
+  $('ask').textContent='Ask about the next one';$('ask').href='https://ig.me/m/koraclub.official';
+}
+</script>
+</body>
+</html>
